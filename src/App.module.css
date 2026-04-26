@@ -1,0 +1,118 @@
+.container {
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.timerCard {
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  padding: 20px;
+  background-color: var(--container-bg);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+}
+
+.modeSwitch {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  marginBottom: 20px;
+}
+
+.modeButton {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+  font-weight: normal;
+  transition: background-color 0.2s;
+}
+
+.modeButtonActive {
+  background-color: rgba(0, 0, 0, 0.15);
+  font-weight: bold;
+}
+
+.timerDisplay {
+  font-size: clamp(80px, 20vw, 120px);
+  font-weight: bold;
+  margin: 40px 0;
+  letter-spacing: -2px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+.mainButton {
+  padding: 16px 48px;
+  font-size: 22px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: var(--button-text);
+  background-color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 6px #ebebeb;
+  transition: all 0.1s;
+}
+
+.mainButton:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px #ebebeb;
+}
+
+.iconButton {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.iconButton:hover {
+  opacity: 1;
+}
+
+.stats {
+  margin-top: 30px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.settingsTrigger {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.settingsTrigger:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
